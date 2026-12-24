@@ -109,3 +109,8 @@ p{color:var(--muted)}
 .hero-visual{grid-area:visual;align-self:center}
 .hero-grid>.apex{grid-area:apex;align-self:start;margin-top:8px}
 @media(max-width:800px){.hero-grid{grid-template-areas:"copy" "visual" "apex";gap:22px}.hero-copy{align-self:start}.hero-grid>.apex{margin-top:0}}
+/* Align genuine product shots across each row and make scrollable examples keyboard-visible. */
+.card{display:flex;flex-direction:column}
+.card-body{flex:1}
+.card figure figcaption .text-link,.figcaption .text-link{white-space:normal}
+.table-scroll:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
