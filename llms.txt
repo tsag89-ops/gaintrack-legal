@@ -16,6 +16,9 @@ GainTrack helps lifters track sets, repetitions, weights, routines, workout hist
 - [Workout and nutrition log](https://gaintrack.app/guides/workout-nutrition/)
 - [Οδηγός PPL](https://gaintrack.app/el/odigos-ppl/)
 
+- [RPE and RIR: log your effort](https://gaintrack.app/guides/rpe-rir/)
+- [RPE και RIR (Ελληνικά)](https://gaintrack.app/el/odigos-rpe-rir/)
+
 ## Support and privacy
 
 - [Privacy Policy](https://gaintrack.app/privacy.html)
