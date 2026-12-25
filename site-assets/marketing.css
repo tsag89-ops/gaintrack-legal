@@ -114,3 +114,13 @@ p{color:var(--muted)}
 .card-body{flex:1}
 .card figure figcaption .text-link,.figcaption .text-link{white-space:normal}
 .table-scroll:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+/* NY27 campaign strip: hidden means hidden, including when script fails. */
+.ny27-strip[hidden]{display:none!important}
+.ny27-strip{background:#211c18;border-bottom:1px solid #6b432a;padding:14px 0}
+.ny27-strip .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 24px}
+.ny27-strip__badge{font-size:.77rem;font-weight:800;letter-spacing:.07em;color:var(--accent);text-transform:uppercase;margin-bottom:3px}
+.ny27-strip__offer{color:var(--ink);font-weight:750;line-height:1.35;font-size:clamp(1rem,2vw,1.22rem);overflow-wrap:anywhere}
+.ny27-strip__terms{font-size:.78rem;color:var(--muted);line-height:1.45;margin-top:3px}
+.ny27-strip .btn{min-height:44px;white-space:normal}
+@media(max-width:640px){.ny27-strip .wrap{grid-template-columns:minmax(0,1fr);gap:10px}.ny27-strip .btn{width:100%;justify-self:stretch}.ny27-strip{padding:12px 0}}
