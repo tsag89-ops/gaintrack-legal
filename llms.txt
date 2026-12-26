@@ -19,6 +19,9 @@ GainTrack helps lifters track sets, repetitions, weights, routines, workout hist
 - [RPE and RIR: log your effort](https://gaintrack.app/guides/rpe-rir/)
 - [RPE και RIR (Ελληνικά)](https://gaintrack.app/el/odigos-rpe-rir/)
 
+- [Rest between sets](https://gaintrack.app/guides/rest-between-sets/)
+- [Διάλειμμα ανάμεσα στα σετ (Ελληνικά)](https://gaintrack.app/el/xekourasi-metaxy-set/)
+
 ## Support and privacy
 
 - [Privacy Policy](https://gaintrack.app/privacy.html)
