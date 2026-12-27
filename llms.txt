@@ -22,6 +22,9 @@ GainTrack helps lifters track sets, repetitions, weights, routines, workout hist
 - [Rest between sets](https://gaintrack.app/guides/rest-between-sets/)
 - [Διάλειμμα ανάμεσα στα σετ (Ελληνικά)](https://gaintrack.app/el/xekourasi-metaxy-set/)
 
+- [Full-body workout: 2 or 3 days a week?](https://gaintrack.app/guides/full-body-workout/)
+- [Πρόγραμμα full body (Ελληνικά)](https://gaintrack.app/el/programma-full-body/)
+
 ## Support and privacy
 
 - [Privacy Policy](https://gaintrack.app/privacy.html)
