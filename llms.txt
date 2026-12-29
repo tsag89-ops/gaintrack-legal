@@ -28,6 +28,9 @@ GainTrack helps lifters track sets, repetitions, weights, routines, workout hist
 - [Weekly sets per muscle group](https://gaintrack.app/guides/sets-per-muscle-per-week/)
 - [Σετ ανά μυϊκή ομάδα (Ελληνικά)](https://gaintrack.app/el/set-ana-myiki-omada/)
 
+- [Daily protein for muscle growth](https://gaintrack.app/guides/protein-per-day/)
+- [Πόση πρωτεΐνη την ημέρα (Ελληνικά)](https://gaintrack.app/el/proteini-ana-imera/)
+
 ## Support and privacy
 
 - [Privacy Policy](https://gaintrack.app/privacy.html)
