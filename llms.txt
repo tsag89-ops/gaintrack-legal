@@ -31,6 +31,9 @@ GainTrack helps lifters track sets, repetitions, weights, routines, workout hist
 - [Daily protein for muscle growth](https://gaintrack.app/guides/protein-per-day/)
 - [Πόση πρωτεΐνη την ημέρα (Ελληνικά)](https://gaintrack.app/el/proteini-ana-imera/)
 
+- [Realistic fitness goals for 2027](https://gaintrack.app/guides/fitness-goals/)
+- [Στόχοι γυμναστικής 2027 (Ελληνικά)](https://gaintrack.app/el/stoxoi-gymnastikis/)
+
 ## Support and privacy
 
 - [Privacy Policy](https://gaintrack.app/privacy.html)
