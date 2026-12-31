@@ -34,6 +34,9 @@ GainTrack helps lifters track sets, repetitions, weights, routines, workout hist
 - [Realistic fitness goals for 2027](https://gaintrack.app/guides/fitness-goals/)
 - [Στόχοι γυμναστικής 2027 (Ελληνικά)](https://gaintrack.app/el/stoxoi-gymnastikis/)
 
+- [How much weight to lift at the gym](https://gaintrack.app/guides/choosing-starting-weight/)
+- [Πόσα κιλά στο γυμναστήριο (Ελληνικά)](https://gaintrack.app/el/posa-kila-gymnastirio/)
+
 ## Support and privacy
 
 - [Privacy Policy](https://gaintrack.app/privacy.html)
