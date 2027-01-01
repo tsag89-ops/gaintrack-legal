@@ -37,6 +37,9 @@ GainTrack helps lifters track sets, repetitions, weights, routines, workout hist
 - [How much weight to lift at the gym](https://gaintrack.app/guides/choosing-starting-weight/)
 - [Πόσα κιλά στο γυμναστήριο (Ελληνικά)](https://gaintrack.app/el/posa-kila-gymnastirio/)
 
+- [Warm-up sets before lifting](https://gaintrack.app/guides/warm-up-sets/)
+- [Σετ προθέρμανσης (Ελληνικά)](https://gaintrack.app/el/set-prothermansis/)
+
 ## Support and privacy
 
 - [Privacy Policy](https://gaintrack.app/privacy.html)
