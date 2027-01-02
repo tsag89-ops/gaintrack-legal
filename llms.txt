@@ -40,6 +40,9 @@ GainTrack helps lifters track sets, repetitions, weights, routines, workout hist
 - [Warm-up sets before lifting](https://gaintrack.app/guides/warm-up-sets/)
 - [Σετ προθέρμανσης (Ελληνικά)](https://gaintrack.app/el/set-prothermansis/)
 
+- [Deload week: when to train lighter](https://gaintrack.app/guides/deload-week/)
+- [Εβδομάδα deload (Ελληνικά)](https://gaintrack.app/el/evdomada-deload/)
+
 ## Support and privacy
 
 - [Privacy Policy](https://gaintrack.app/privacy.html)
